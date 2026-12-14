@@ -1,5 +1,5 @@
 <script lang="ts">
-    import HeroTitle from '$lib/HeroTitle.svelte';
+    import { HeroTitle } from '@gxorge/gweb';
 </script>    
 
 <svelte:head>
